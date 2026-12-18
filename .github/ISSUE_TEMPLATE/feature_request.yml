@@ -1,0 +1,38 @@
+name: Feature request
+description: Suggest a new check, install target, host note, or improvement to the skill.
+title: "feat: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The best proposals start with a real failure or a real repository where the current skill falls short. Concrete examples get reviewed fastest.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you hitting?
+      description: Describe the repository situation and what the agent does wrong or cannot do today.
+      placeholder: In our monorepo, ... so the agent ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to change?
+      description: Keep it as small as the problem allows. Mention which part of the repo owns it if you know.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives and evidence
+      description: Workarounds tried, examples from other tools, or commands/output that show the gap. If this is a new host install path, link the host's documented skills location.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and the README/INSTALL docs for this.
+          required: true
+        - label: I did not include secrets, tokens, or private repository contents.
+          required: true

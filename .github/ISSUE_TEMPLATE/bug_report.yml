@@ -1,0 +1,59 @@
+name: Bug report
+description: Report a broken link check, wrong scan result, bad install, or confusing skill behavior.
+title: "bug: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please do not include real secrets, tokens, private repository contents, or personal data. For security issues, use the Security tab instead of a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what you expected and what happened instead. Include the exact output or error text if you have it.
+      placeholder: I ran ... and expected ... but got ...
+    validations:
+      required: true
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Which part is affected?
+      options:
+        - Scanner (scripts/scan-repo.mjs)
+        - Validator (scripts/validate-agents.mjs)
+        - Installer (scripts/install.mjs)
+        - Skill instructions (SKILL.md / references)
+        - Example repo (examples/acme-api)
+        - Illustrations / build script
+        - Docs / README / INSTALL
+        - CI or packaging
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce it?
+      description: Steps, commands, or a minimal repository layout. If the bug needs a specific AGENTS.md or package.json, paste the smallest version that shows it.
+      placeholder: |
+        1. Create a repo with ...
+        2. Run `node scripts/validate-agents.mjs --root .`
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions and host
+      description: Node version, operating system, and the agent host if the skill behavior is involved.
+      placeholder: Node 22.20.0, Windows 11, Claude Code (if relevant)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed secrets, tokens, and private data from this report.
+          required: true

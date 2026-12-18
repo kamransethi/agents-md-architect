@@ -1,0 +1,44 @@
+{
+  "name": "agents-md-architect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portable agent skill that scans a repository, writes the AGENTS.md a fresh coding agent needs, and validates every link, command, and gate.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Kamran Sethi",
+    "url": "https://github.com/kamransethi"
+  },
+  "homepage": "https://github.com/kamransethi/agents-md-architect#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kamransethi/agents-md-architect.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kamransethi/agents-md-architect/issues"
+  },
+  "keywords": [
+    "agent-skills",
+    "agents-md",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "coding-agents",
+    "opencode",
+    "developer-tools",
+    "documentation",
+    "context-engineering"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "scan": "node scripts/scan-repo.mjs --root .",
+    "validate": "node scripts/validate-agents.mjs --root . --warn-bytes 6000 --max-bytes 8000",
+    "test": "node --test",
+    "test:examples": "node scripts/validate-agents.mjs --root examples/acme-api --warn-bytes 6000 --max-bytes 8000",
+    "check": "npm test && npm run validate && npm run test:examples",
+    "install-skill": "node scripts/install.mjs",
+    "illustrations": "node scripts/build-illustrations.mjs"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "acme-orders-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Tiny zero-dependency example service used to demonstrate AGENTS.md Architect.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node scripts/lint.mjs",
+    "check": "npm run lint && npm test"
+  }
+}
