@@ -96,6 +96,12 @@ Both files are called `AGENTS.md`. Only one changes what the agent does first.
 
 The examples above mirror the working commands and real layer boundary in [`examples/acme-api`](examples/acme-api/AGENTS.md), a tiny zero-dependency Node service used to test this skill on something real. See the [full case study](examples/README.md) for the generic guide it replaced, the guide it got, and the commands that check it.
 
+## What the research says
+
+![Evidence brief: AGENTS.md adoption is mainstream, but impact is conditional — three studies show mixed results, quality gaps remain, and specific verified instructions are what earn a place](assets/evidence.svg)
+
+AGENTS.md is now mainstream in popular repositories, but the 2026 evidence does not support treating it as a performance switch. In the tested settings, generic or auto-generated context added cost without a measurable success gain, while developer-written files performed better than generated ones. What the research does support is specificity: concrete commands, tools, and non-obvious repository rules get followed. The [research brief](docs/research-brief.md) covers the five studies, their numbers, limitations, and the design choices they imply for this skill.
+
 ## Try it directly
 
 You do not need an agent to use the two scripts. Both are read-only and dependency-free:
@@ -139,7 +145,7 @@ The skill is plain Markdown plus Node built-ins. There is no plugin runtime, no 
 
 **Does it handle large repositories?** The scanner inventories up to 30,000 files by default (`--max-files` changes the cap). Large and multi-area repositories get a small root guide plus scoped guides only where area rules genuinely differ.
 
-**Do you have benchmark numbers?** No, and this README will not invent any. The repo ships automated tests for the scanner, validator, installer, and worked example, plus a rubric that reports empirical evidence as present, partial, or not demonstrated. When there is real outcome data, it will be linked here with its method and limits.
+**Do you have benchmark numbers?** No, and this README will not invent any. The repo ships automated tests for the scanner, validator, installer, and worked example, plus a rubric that reports empirical evidence as present, partial, or not demonstrated. The [research brief](docs/research-brief.md) summarizes external studies on AGENTS.md; those are not benchmarks of this skill. When there is real outcome data for the skill, it will be linked here with its method and limits.
 
 ## Contributing
 

@@ -2,6 +2,12 @@
 
 All notable changes to AGENTS.md Architect are recorded here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- Research brief (`docs/research-brief.md`) and evidence exhibit (`assets/evidence.svg`, `assets/social/evidence.png`) summarizing 2026 studies on AGENTS.md, plus a research-led LinkedIn post in `docs/launch-kit.md`.
+
 ## [1.0.0] - 2026-12-18
 
 First public release.
