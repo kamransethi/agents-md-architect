@@ -616,201 +616,150 @@ function buildBeforeAfter() {
 }
 
 // ---------------------------------------------------------------------------
-// 5. Evidence brief — research-led executive exhibit for README and LinkedIn.
+// 5. Operating manual — why AGENTS.md matters and how an excellent one is built.
 // ---------------------------------------------------------------------------
-function buildEvidence() {
-  const s = createScene('evidence', 1200, 1500, C.paper);
+function buildOperatingManual() {
+  const s = createScene('operating-manual', 1200, 1500, C.paper);
   const cardStroke = '#E2E8F0';
-  const roseInk = '#9F1239';
 
   // Header.
-  s.badge({ x: 48, y: 34, w: 250, h: 30, text: 'AGENTS.MD · THE EVIDENCE', size: 13.5, bg: C.tealSoft, fg: C.tealDark, stroke: '#5EEAD4' });
-  s.text({ x: 782, y: 39, w: 370, text: 'RESEARCH BRIEF  ·  DECEMBER 2026', size: 13, color: C.muted, font: 7, align: 'right' });
+  s.badge({ x: 48, y: 34, w: 280, h: 30, text: 'AGENTS.MD · THE OPERATING MANUAL', size: 13.5, bg: C.tealSoft, fg: C.tealDark, stroke: '#5EEAD4' });
+  s.text({ x: 720, y: 39, w: 432, text: 'WHY IT MATTERS  ·  HOW TO STRUCTURE IT', size: 13, color: C.muted, font: 7, align: 'right' });
   s.line({ x: 48, y: 76, points: [[0, 0], [1104, 0]], color: C.line, width: 1.5 });
-  s.text({ x: 48, y: 90, w: 1104, text: 'Adoption is mainstream.', size: 50, color: C.ink, font: 7, lh: 1.0 });
-  s.text({ x: 48, y: 143, w: 1104, text: 'Impact is conditional.', size: 50, color: C.tealDark, font: 7, lh: 1.0 });
-  s.text({
-    x: 48,
-    y: 200,
-    w: 1104,
-    text: 'The file is not a performance switch. Specific, repository-true instructions are.',
-    size: 20,
-    color: C.slate,
-  });
+  s.text({ x: 48, y: 90, w: 1104, text: 'Every agent session starts cold.', size: 49, color: C.ink, font: 7, lh: 1.0 });
+  s.text({ x: 48, y: 143, w: 1104, text: 'A great AGENTS.md fixes that.', size: 49, color: C.tealDark, font: 7, lh: 1.0 });
+  s.text({ x: 48, y: 200, w: 1104, text: 'The one short, verified guide every agent reads before it acts.', size: 21, color: C.slate });
 
-  // 01 — Adoption.
-  s.text({ x: 48, y: 246, w: 1104, text: '01  ·  ADOPTION IS ALREADY MAINSTREAM', size: 14, color: C.tealDark, font: 7 });
-  s.rect({ x: 48, y: 272, w: 1104, h: 136, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 18 });
-  s.line({ x: 420, y: 292, points: [[0, 0], [0, 96]], color: cardStroke, width: 1.5 });
-  s.line({ x: 716, y: 292, points: [[0, 0], [0, 96]], color: cardStroke, width: 1.5 });
+  // 01 — Why it matters.
+  s.text({ x: 48, y: 250, w: 420, text: '01  ·  WHY IT MATTERS', size: 14, color: C.tealDark, font: 7 });
+  s.text({ x: 400, y: 251, w: 752, text: 'ADOPTION: 26.3% OF 22,854 POPULAR REPOS SHIP A ROOT AGENTS.MD OR CLAUDE.MD  ·  59.6% AT 100K+ STARS', size: 12.3, color: C.muted, font: 7, align: 'right' });
 
-  // Column 1: overall adoption.
-  s.text({ x: 70, y: 284, w: 330, text: '26.3%', size: 46, color: C.tealDark, font: 7, lh: 1.05 });
-  s.text({
-    x: 70,
-    y: 342,
-    w: 334,
-    text: 'of 22,854 popular, active repos (6,006)\ncarry a root AGENTS.md or CLAUDE.md',
-    size: 14.8,
-    color: C.slate,
-    lh: 1.33,
-  });
-
-  // Column 2: top of the star distribution.
-  s.text({ x: 444, y: 284, w: 250, text: '59.6%', size: 46, color: C.ink, font: 7, lh: 1.05 });
-  s.text({
-    x: 444,
-    y: 342,
-    w: 258,
-    text: 'of the 89 repos with 100k+ stars;\nadoption rises with popularity.',
-    size: 14.4,
-    color: C.slate,
-    lh: 1.33,
-  });
-
-  // Column 3: the format is consolidating.
-  s.text({ x: 740, y: 286, w: 380, text: 'THE DEFAULT FORMAT', size: 12.5, color: C.tealDark, font: 7 });
-  s.text({ x: 740, y: 305, w: 380, text: 'AGENTS.md is winning.', size: 20, color: C.ink, font: 7 });
-  s.text({
-    x: 740,
-    y: 337,
-    w: 384,
-    text: 'New adopters now start there; dual-file repos\nusually point CLAUDE.md to it.',
-    size: 14.4,
-    color: C.slate,
-    lh: 1.35,
-  });
-
-  // 02 — Evidence table.
-  s.text({ x: 48, y: 430, w: 1104, text: '02  ·  WHAT THE EVIDENCE SAYS: THREE STUDIES, ONE PATTERN', size: 14, color: C.tealDark, font: 7 });
-  s.rect({ x: 48, y: 450, w: 1104, h: 382, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 18 });
-  s.text({ x: 70, y: 464, w: 264, text: 'STUDY & DESIGN', size: 12.5, color: C.muted, font: 7 });
-  s.text({ x: 378, y: 464, w: 320, text: 'HEADLINE RESULT', size: 12.5, color: C.muted, font: 7 });
-  s.text({ x: 738, y: 464, w: 390, text: 'HOW TO READ IT', size: 12.5, color: C.muted, font: 7 });
-  s.line({ x: 68, y: 488, points: [[0, 0], [1064, 0]], color: cardStroke, width: 1.5 });
-  s.line({ x: 356, y: 464, points: [[0, 0], [0, 358]], color: cardStroke, width: 1.5 });
-  s.line({ x: 718, y: 464, points: [[0, 0], [0, 358]], color: cardStroke, width: 1.5 });
-
-  const studies = [
+  const reasons = [
     {
-      accent: C.amberDark,
-      study: 'ETH Zurich · 2026',
-      design: '4 agent/model pairs\n138 tasks + SWE-bench Lite',
-      result: 'No general success lift.\nInference cost: +20% or more.',
-      read: 'LLM-generated files cost more with no gain. Developer-written files beat generated ones (p=0.038), but not the no-file baseline (p=0.21).',
+      x: 48,
+      accent: C.blue,
+      dark: C.blueDark,
+      label: '01  ·  PREPARED',
+      title: 'Starts every session prepared',
+      body: 'A fresh agent knows how to code, not how your repo works. AGENTS.md is the context it reads before it acts.',
     },
     {
-      accent: C.tealDark,
-      study: 'JAWs 2026 · Lulla et al.',
-      design: '1 agent (Codex) · 10 repos\n124 PRs · paired runs',
-      result: 'Runtime: −28.6% median\nOutput tokens: −16.6% median',
-      read: 'Faster, leaner runs with comparable task completion. Correctness was not evaluated — an efficiency signal, not a quality verdict.',
+      x: 424,
+      accent: C.teal,
+      dark: C.tealDark,
+      label: '02  ·  EXPLICIT',
+      title: 'Makes the non-obvious explicit',
+      body: 'Boundaries, exact commands, guardrails, and settled decisions become standing orders instead of tribal knowledge.',
     },
     {
-      accent: C.violetDark,
-      study: 'REALM 2026 · Khatri',
-      design: 'Claude Code + Codex · 3 repos\n17 tasks · 288 runs · gold tests',
-      result: 'No measurable\ncorrectness gain.',
-      read: 'Equivalence bound: 10–15pp. Failures were implementation-skill failures, not missing repository knowledge.',
+      x: 800,
+      accent: C.amber,
+      dark: C.amberDark,
+      label: '03  ·  ACTIONABLE',
+      title: 'Turns guidance into action',
+      body: 'Agents act on what the file makes explicit. Name the command, the boundary, and the rule — not a slogan.',
     },
   ];
-
-  studies.forEach((study, index) => {
-    const y = 490 + index * 110;
-    s.rect({ x: 68, y: y + 16, w: 5, h: 48, bg: study.accent, stroke: 'transparent', radius: 3 });
-    s.text({ x: 84, y: y + 10, w: 262, text: study.study, size: 17.5, color: C.ink, font: 7, lh: 1.1 });
-    s.text({ x: 84, y: y + 37, w: 264, text: study.design, size: 13.7, color: C.slate, lh: 1.32 });
-    s.text({ x: 378, y: y + 18, w: 324, text: study.result, size: 19, color: study.accent, font: 7, lh: 1.2 });
-    s.text({ x: 738, y: y + 13, w: 390, text: wrap(study.read, 48), size: 14.7, color: C.slate, lh: 1.35 });
-
-    if (index < studies.length - 1) {
-      s.line({ x: 68, y: y + 110, points: [[0, 0], [1064, 0]], color: cardStroke, width: 1.5 });
-    }
+  reasons.forEach((reason) => {
+    s.rect({ x: reason.x, y: 278, w: 352, h: 132, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 16 });
+    s.rect({ x: reason.x, y: 278, w: 6, h: 132, bg: reason.accent, stroke: 'transparent', radius: 3 });
+    s.text({ x: reason.x + 22, y: 292, w: 308, text: reason.label, size: 12.5, color: reason.dark, font: 7 });
+    s.text({ x: reason.x + 22, y: 311, w: 310, text: reason.title, size: 19, color: C.ink, font: 7, lh: 1.08 });
+    s.text({ x: reason.x + 22, y: 341, w: 312, text: wrap(reason.body, 40), size: 14.2, color: C.slate, lh: 1.34 });
   });
 
-  // The pattern that ties the three studies together.
-  s.rect({ x: 48, y: 846, w: 1104, h: 48, bg: C.amberTint, stroke: '#FCD34D', strokeWidth: 1.5, radius: 12 });
-  s.rect({ x: 48, y: 846, w: 6, h: 48, bg: C.amber, stroke: 'transparent', radius: 3 });
-  s.text({
-    x: 70,
-    y: 858,
-    w: 1064,
-    text: 'THE PATTERN: concrete commands, tools, and rules get followed. Generic repo tours mostly add cost.',
-    size: 17.5,
-    color: C.amberDark,
-    font: 7,
-    lh: 1.1,
-  });
+  // 02 — The structure of an excellent AGENTS.md.
+  s.text({ x: 48, y: 434, w: 620, text: '02  ·  THE STRUCTURE OF AN EXCELLENT AGENTS.MD', size: 14, color: C.tealDark, font: 7 });
+  s.text({ x: 760, y: 435, w: 392, text: 'EIGHT SECTIONS  ·  ONE SHORT GUIDE', size: 12.5, color: C.muted, font: 7, align: 'right' });
+  s.rect({ x: 48, y: 462, w: 1104, h: 384, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 18 });
+  s.dot({ cx: 82, cy: 502, r: 7, bg: C.coral });
+  s.dot({ cx: 102, cy: 502, r: 7, bg: C.amberBright });
+  s.dot({ cx: 122, cy: 502, r: 7, bg: C.greenBright });
+  s.text({ x: 148, y: 482, w: 320, text: 'AGENTS.md', size: 28, color: C.ink, font: 3 });
+  s.badge({ x: 944, y: 480, w: 184, h: 36, text: 'root guide · budgeted', size: 15, font: 6, bg: '#DCFCE7', fg: C.greenDark, stroke: '#86EFAC', radius: 18 });
+  s.line({ x: 72, y: 532, points: [[0, 0], [1056, 0]], color: cardStroke, width: 1.5 });
+  s.line({ x: 596, y: 532, points: [[0, 0], [0, 300]], color: cardStroke, width: 1.5 });
 
-  // 03 — Quality gap.
-  s.text({ x: 48, y: 916, w: 1104, text: '03  ·  THE QUALITY GAP: MOST FILES ARE NOT YET OPERATING MANUALS', size: 14, color: C.tealDark, font: 7 });
-  const gaps = [
-    { x: 48, stat: '74%', caption: 'of directives give no reason\n(341,852 statements analysed)' },
-    { x: 424, stat: '1 in 3', caption: 'instruction sets show a generator,\ntool, shared-text or AI-creation trace' },
-    { x: 800, stat: '~15%', caption: 'of context files cover security\n(14.8%) or performance (14.5%)' },
+  const sections = [
+    { col: 0, row: 0, n: '01', title: 'Identity, scope & architecture', desc: 'What this repo is, where the boundaries are, and what is off-limits.', accent: C.blue, soft: C.blueSoft, dark: C.blueDark },
+    { col: 0, row: 1, n: '02', title: 'Read first', desc: 'The one architecture or design doc to open before editing.', accent: C.cyan, soft: C.cyanSoft, dark: C.cyan },
+    { col: 0, row: 2, n: '03', title: 'STOP checklist', desc: 'Three to seven blockers to clear before code or an answer.', accent: C.violet, soft: C.violetSoft, dark: C.violetDark },
+    { col: 0, row: 3, n: '04', title: 'Task routing', desc: 'Each change type → its exact owner doc, skill, or file set.', accent: C.blue, soft: C.blueSoft, dark: C.blueDark },
+    { col: 1, row: 0, n: '05', title: 'Commands & verification', desc: 'Exact setup, test, lint, build, and done-gate commands.', accent: C.amber, soft: C.amberSoft, dark: C.amberDark },
+    { col: 1, row: 1, n: '06', title: 'Invariants & enforcers', desc: 'Each rule names the lint, test, CI job, or reviewer that owns it.', accent: C.green, soft: C.greenSoft, dark: C.greenDark },
+    { col: 1, row: 2, n: '07', title: 'Settled decisions', desc: 'What an agent should not re-propose, linked to the rationale owner.', accent: C.rose, soft: C.roseSoft, dark: '#9F1239' },
+    { col: 1, row: 3, n: '08', title: 'Done gate & stop rule', desc: "An exact command proves done. If it can't run: stop, name the rule, ask.", accent: C.slate, soft: C.mist, dark: C.ink },
   ];
-  gaps.forEach((gap) => {
-    s.rect({ x: gap.x, y: 940, w: 352, h: 122, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 16 });
-    s.text({ x: gap.x + 22, y: 950, w: 308, text: gap.stat, size: 44, color: roseInk, font: 7, lh: 1.03 });
-    s.text({ x: gap.x + 22, y: 1004, w: 308, text: gap.caption, size: 14.4, color: C.slate, lh: 1.3 });
+  const colX = [72, 620];
+  for (let r = 1; r < 4; r++) {
+    const lineY = 544 + r * 72;
+    s.line({ x: 72, y: lineY, points: [[0, 0], [500, 0]], color: '#EEF2F7', width: 1.5 });
+    s.line({ x: 620, y: lineY, points: [[0, 0], [500, 0]], color: '#EEF2F7', width: 1.5 });
+  }
+  sections.forEach((section) => {
+    const x = colX[section.col];
+    const y = 544 + section.row * 72;
+    s.rect({ x, y: y + 10, w: 36, h: 36, bg: section.soft, stroke: section.accent, strokeWidth: 1.8, radius: 10 });
+    s.text({ x, y: y + 19, w: 36, text: section.n, size: 15.5, color: section.dark, font: 7, align: 'center' });
+    s.text({ x: x + 48, y: y + 6, w: 438, text: section.title, size: 16.5, color: C.ink, font: 7, lh: 1.08 });
+    s.text({ x: x + 48, y: y + 29, w: 438, text: wrap(section.desc, 56), size: 13.8, color: C.slate, lh: 1.3 });
   });
 
-  // 04 — From evidence to an operating manual.
-  s.text({ x: 48, y: 1080, w: 1104, text: '04  ·  FROM EVIDENCE TO AN OPERATING MANUAL', size: 14, color: C.tealDark, font: 7 });
+  // 03 — What makes it excellent.
+  s.text({ x: 48, y: 872, w: 520, text: '03  ·  WHAT MAKES IT EXCELLENT', size: 14, color: C.tealDark, font: 7 });
+  s.text({ x: 760, y: 873, w: 392, text: 'THE STANDARD BEHIND EVERY LINE', size: 12.5, color: C.muted, font: 7, align: 'right' });
 
-  // Left: what earns a line.
-  s.rect({ x: 48, y: 1104, w: 632, h: 264, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 18 });
-  s.text({ x: 72, y: 1117, w: 584, text: 'What earns a line in AGENTS.md', size: 22, color: C.ink, font: 7, lh: 1.0 });
-  s.text({ x: 72, y: 1148, w: 584, text: 'The bar: does it change what the agent does first?', size: 14.4, color: C.slate });
-
-  const principles = [
-    { x: 72, y: 1178, color: C.blueDark, title: '01  Evidence, not invention', desc: 'Every path, command, and boundary traces to the repo.' },
-    { x: 388, y: 1178, color: C.tealDark, title: '02  Standing orders, not a wiki', desc: 'Budgeted root guide. Deep detail stays behind links with one owner.' },
-    { x: 72, y: 1248, color: C.amberDark, title: '03  Enforcers, not slogans', desc: 'Each invariant names the check, test, or reviewer that owns it.' },
-    { x: 388, y: 1248, color: C.violetDark, title: '04  Done is a gate', desc: 'One exact proving command. If blocked: stop and ask.' },
+  const standards = [
+    { accent: C.blue, soft: C.blueSoft, dark: C.blueDark, title: 'Standing orders, not a wiki', desc: 'Root holds what changes behavior on every task. Detail lives behind links.' },
+    { accent: C.teal, soft: C.tealSoft, dark: C.tealDark, title: 'Evidence over invention', desc: 'Every command, path, and pointer comes from the repo or is verified against it.' },
+    { accent: C.amber, soft: C.amberSoft, dark: C.amberDark, title: 'Enforcers, not slogans', desc: 'Each invariant names the lint, test, CI job, or reviewer that owns it.' },
+    { accent: C.violet, soft: C.violetSoft, dark: C.violetDark, title: 'Done is a gate', desc: "An exact command proves the change. If it can't run: stop and ask." },
   ];
-  principles.forEach((principle) => {
-    s.text({ x: principle.x, y: principle.y, w: 292, text: principle.title, size: 16.2, color: principle.color, font: 7, lh: 1.05 });
-    s.text({ x: principle.x, y: principle.y + 22, w: 292, text: wrap(principle.desc, 36), size: 14.2, color: C.slate, lh: 1.33 });
+  const stdX = [48, 328, 608, 888];
+  standards.forEach((standard, index) => {
+    const x = stdX[index];
+    s.rect({ x, y: 900, w: 264, h: 148, bg: C.white, stroke: cardStroke, strokeWidth: 1.5, radius: 16 });
+    s.ellipse({ x: x + 20, y: 918, w: 32, h: 32, bg: standard.soft, stroke: standard.accent, strokeWidth: 1.8 });
+    s.text({ x: x + 20, y: 923, w: 32, text: '✓', size: 18, color: standard.dark, align: 'center' });
+    s.text({ x: x + 20, y: 958, w: 228, text: standard.title, size: 17, color: C.ink, font: 7, lh: 1.08 });
+    s.text({ x: x + 20, y: 984, w: 228, text: wrap(standard.desc, 31), size: 13.6, color: C.slate, lh: 1.33 });
   });
-  s.line({ x: 72, y: 1318, points: [[0, 0], [584, 0]], color: cardStroke, width: 1.5 });
-  s.text({ x: 72, y: 1329, w: 584, text: 'Result: a short, verified operating manual — not a repository tour.', size: 15.2, color: C.tealDark, font: 7 });
 
-  // Right: the solution.
-  s.rect({ x: 704, y: 1104, w: 448, h: 264, bg: C.navy, stroke: C.navy, radius: 18 });
-  s.text({ x: 728, y: 1120, w: 400, text: 'THE SOLUTION', size: 13.2, color: C.tealBright, font: 7 });
-  s.text({ x: 728, y: 1141, w: 400, text: 'AGENTS.md Architect', size: 26.5, color: C.cream, font: 7, lh: 1.05 });
-  s.text({
-    x: 728,
-    y: 1180,
-    w: 400,
-    text: wrap('Scans repo evidence. Writes a budgeted operating manual. Validates every link, path, package script, and size budget.', 46),
-    size: 15,
-    color: '#CBD5E1',
-    lh: 1.38,
-  });
-  s.text({ x: 728, y: 1250, w: 400, text: 'Scores 12 quality dimensions. Names the gaps.', size: 14.6, color: C.tealBright, font: 6 });
-  s.badge({ x: 728, y: 1288, w: 118, h: 28, text: 'MIT · open source', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
-  s.badge({ x: 854, y: 1288, w: 122, h: 28, text: '0 dependencies', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
-  s.badge({ x: 984, y: 1288, w: 128, h: 28, text: '12-dimension audit', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
-  s.text({ x: 728, y: 1330, w: 400, text: 'github.com/kamransethi/agents-md-architect', size: 13, color: C.dim, font: 3 });
+  // 04 — Build it with AGENTS.md Architect.
+  s.text({ x: 48, y: 1074, w: 560, text: '04  ·  BUILD IT WITH AGENTS.MD ARCHITECT', size: 14, color: C.tealDark, font: 7 });
+  s.text({ x: 700, y: 1075, w: 452, text: 'ONE RUN  ·  ZERO DEPENDENCIES  ·  ANY AGENT SKILLS HOST', size: 12.3, color: C.muted, font: 7, align: 'right' });
+  s.rect({ x: 48, y: 1102, w: 1104, h: 252, bg: C.navy, stroke: C.navy, radius: 18 });
 
-  // Call to action.
-  s.rect({ x: 48, y: 1380, w: 1104, h: 48, bg: C.navy, stroke: C.navy, radius: 12 });
-  s.text({ x: 68, y: 1396, w: 72, text: 'TRY IT', size: 13, color: C.tealBright, font: 7 });
-  s.text({ x: 146, y: 1393, w: 540, text: 'npx skills add kamransethi/agents-md-architect', size: 15.5, color: C.cream, font: 3 });
-  s.text({ x: 700, y: 1389, w: 434, text: 'Open source · MIT · zero dependencies', size: 13.2, color: '#CBD5E1', font: 6, align: 'right' });
-  s.text({ x: 700, y: 1406, w: 434, text: 'github.com/kamransethi/agents-md-architect', size: 12.6, color: C.tealBright, font: 3, align: 'right' });
+  // Left: the solution and workflow.
+  s.text({ x: 72, y: 1120, w: 560, text: 'THE SOLUTION', size: 13, color: C.tealBright, font: 7 });
+  s.text({ x: 72, y: 1141, w: 560, text: 'AGENTS.md Architect', size: 28, color: C.cream, font: 7, lh: 1.05 });
+  s.text({ x: 72, y: 1180, w: 572, text: 'An open-source agent skill that turns repo evidence\ninto a verified operating manual.', size: 15.2, color: '#CBD5E1', lh: 1.36 });
+  s.text({ x: 72, y: 1236, w: 580, text: 'DEEP-SCAN  →  WRITE & PRESERVE  →  VALIDATE  →  SCORE 12 DIMENSIONS', size: 14.2, color: C.tealBright, font: 7 });
+  s.text({ x: 72, y: 1262, w: 580, text: 'Checks every link, path, package script, and budget. Names the gaps.', size: 14.4, color: '#CBD5E1' });
+  s.badge({ x: 72, y: 1298, w: 64, h: 28, text: 'MIT', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
+  s.badge({ x: 144, y: 1298, w: 126, h: 28, text: '0 dependencies', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
+  s.badge({ x: 278, y: 1298, w: 174, h: 28, text: 'any Agent Skills host', size: 12, bg: '#0E2A38', fg: C.tealBright, stroke: '#1E6B73', radius: 14 });
+
+  // Right: install panel.
+  s.rect({ x: 672, y: 1118, w: 456, h: 220, bg: C.cream, stroke: 'transparent', radius: 16 });
+  s.text({ x: 696, y: 1134, w: 400, text: 'TRY IT ON YOUR REPO', size: 12.8, color: C.tealDark, font: 7 });
+  s.rect({ x: 696, y: 1158, w: 408, h: 46, bg: C.navy, stroke: C.navy, radius: 12 });
+  s.text({ x: 712, y: 1169, w: 380, text: 'npx skills add kamransethi/agents-md-architect', size: 13.2, color: C.cream, font: 3 });
+  s.text({ x: 696, y: 1214, w: 408, text: 'github.com/kamransethi/agents-md-architect', size: 13.2, color: C.navy, font: 3 });
+  s.line({ x: 696, y: 1244, points: [[0, 0], [408, 0]], color: '#CBD5E1', width: 1.5 });
+  s.text({ x: 696, y: 1256, w: 408, text: 'YOU GET', size: 12.3, color: C.muted, font: 7 });
+  s.text({ x: 696, y: 1276, w: 408, text: 'A validated AGENTS.md + a 12-dimension scorecard.', size: 14.2, color: C.ink, font: 6 });
+  s.text({ x: 696, y: 1301, w: 408, text: '0 ERRORS IS THE BAR  ·  WARNINGS EXPLAINED', size: 13.2, color: C.tealDark, font: 7 });
 
   // Sources footnote.
   s.text({
     x: 48,
-    y: 1436,
+    y: 1388,
     w: 1104,
-    text: 'Sources: Zarzycki 2026 (22,854-repo census); Gloaguen et al., ETH Zurich 2026 (CTXbench + SWE-bench Lite); Lulla et al., JAWs 2026 (10 repos, 124 PRs);\nKhatri, REALM 2026 (288 runs); Chatlatanagulchai et al. 2026 (2,303 files). Full methods, limits, and citations:\ngithub.com/kamransethi/agents-md-architect/blob/main/docs/research-brief.md',
+    text: 'Sources: Zarzycki 2026 (census of 22,854 popular, active repos); Chatlatanagulchai et al. 2026 (2,303 context files);\nGloaguen et al. 2026 (instruction-following analysis). Full guide, structure, and citations:\ngithub.com/kamransethi/agents-md-architect/blob/main/docs/agents-md-guide.md',
     size: 13.2,
     color: C.muted,
-    lh: 1.32,
+    lh: 1.34,
   });
 
   return s;
@@ -824,7 +773,7 @@ const ARTBOARDS = {
   'how-it-works': { build: buildHowItWorks, output: { svg: 'how-it-works.svg', png: 'social/how-it-works.png' } },
   anatomy: { build: buildAnatomy, output: { svg: 'anatomy.svg', png: 'social/anatomy.png' } },
   'before-after': { build: buildBeforeAfter, output: { svg: 'before-after.svg', png: 'social/before-after.png' } },
-  evidence: { build: buildEvidence, output: { svg: 'evidence.svg', png: 'social/evidence.png' } },
+  'operating-manual': { build: buildOperatingManual, output: { svg: 'operating-manual.svg', png: 'social/operating-manual.png' } },
 };
 
 function runExcalidraw(args) {

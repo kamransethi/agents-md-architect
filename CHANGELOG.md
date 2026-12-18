@@ -6,7 +6,7 @@ All notable changes to AGENTS.md Architect are recorded here. The format follows
 
 ### Added
 
-- Research brief (`docs/research-brief.md`) and evidence exhibit (`assets/evidence.svg`, `assets/social/evidence.png`) summarizing 2026 studies on AGENTS.md, plus a research-led LinkedIn post in `docs/launch-kit.md`.
+- AGENTS.md guide (`docs/agents-md-guide.md`) and operating-manual exhibit (`assets/operating-manual.svg`, `assets/social/operating-manual.png`) covering why AGENTS.md matters, the eight sections of an excellent guide, and the four-part standard behind it, plus a LinkedIn post in `docs/launch-kit.md`.
 
 ## [1.0.0] - 2026-12-18
 
