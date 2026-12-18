@@ -13,8 +13,8 @@
       "name": "how-it-works",
       "index": "a0",
       "version": null,
-      "versionNonce": 737510354,
-      "updated": 1797606114140
+      "versionNonce": 1437471726,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -23,8 +23,8 @@
       "y": 42,
       "width": 170,
       "height": 30,
-      "strokeColor": "#5EEAD4",
-      "backgroundColor": "#CCFBF1",
+      "strokeColor": "#93B9DA",
+      "backgroundColor": "#DCEAF6",
       "fillStyle": "solid",
       "strokeWidth": 1,
       "strokeStyle": "solid",
@@ -38,8 +38,8 @@
       "groupIds": [],
       "index": "a1",
       "version": null,
-      "versionNonce": 1525865038,
-      "updated": 1797606114140
+      "versionNonce": 853535218,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -49,8 +49,8 @@
       "height": 17.5,
       "text": "THE WORKFLOW",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#0F766E",
+      "fontFamily": 6,
+      "strokeColor": "#164A78",
       "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "top",
@@ -63,8 +63,8 @@
       "groupIds": [],
       "index": "a2",
       "version": null,
-      "versionNonce": 637090194,
-      "updated": 1797606114140
+      "versionNonce": 1524721198,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -74,8 +74,8 @@
       "height": 46.2,
       "text": "From cold repo to a guide your agent can use.",
       "fontSize": 42,
-      "fontFamily": 7,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -88,8 +88,8 @@
       "groupIds": [],
       "index": "a3",
       "version": null,
-      "versionNonce": 1014915214,
-      "updated": 1797606114140
+      "versionNonce": 1257364402,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -100,7 +100,7 @@
       "text": "One skill. Four steps. Evidence before edits — and a validator at the finish line.",
       "fontSize": 20,
       "fontFamily": 6,
-      "strokeColor": "#475569",
+      "strokeColor": "#43566B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -113,8 +113,8 @@
       "groupIds": [],
       "index": "a4",
       "version": null,
-      "versionNonce": 427833170,
-      "updated": 1797606114140
+      "versionNonce": 2054189166,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -123,7 +123,7 @@
       "y": 192,
       "width": 249,
       "height": 402,
-      "strokeColor": "#DBEAFE",
+      "strokeColor": "#D7E6F3",
       "backgroundColor": "#FFFFFF",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -138,8 +138,8 @@
       "groupIds": [],
       "index": "a5",
       "version": null,
-      "versionNonce": 120515302,
-      "updated": 1797606114286,
+      "versionNonce": 1154676285,
+      "updated": 1797610662350,
       "boundElements": [
         {
           "id": "how-it-works-arrow-41",
@@ -153,8 +153,8 @@
       "y": 212,
       "width": 48,
       "height": 48,
-      "strokeColor": "#2563EB",
-      "backgroundColor": "#DBEAFE",
+      "strokeColor": "#2166A5",
+      "backgroundColor": "#D7E6F3",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -166,8 +166,8 @@
       "groupIds": [],
       "index": "a6",
       "version": null,
-      "versionNonce": 115440914,
-      "updated": 1797606114140
+      "versionNonce": 1612985006,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -177,8 +177,8 @@
       "height": 28.75,
       "text": "1",
       "fontSize": 23,
-      "fontFamily": 7,
-      "strokeColor": "#1D4ED8",
+      "fontFamily": 6,
+      "strokeColor": "#0F3A63",
       "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "top",
@@ -191,8 +191,8 @@
       "groupIds": [],
       "index": "a7",
       "version": null,
-      "versionNonce": 1875776782,
-      "updated": 1797606114140
+      "versionNonce": 1232082738,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -202,8 +202,8 @@
       "height": 17.5,
       "text": "STEP 1",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#1D4ED8",
+      "fontFamily": 6,
+      "strokeColor": "#0F3A63",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -216,8 +216,8 @@
       "groupIds": [],
       "index": "a8",
       "version": null,
-      "versionNonce": 1267993298,
-      "updated": 1797606114140
+      "versionNonce": 1453698286,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -227,8 +227,8 @@
       "height": 27.599999999999998,
       "text": "Deep scan",
       "fontSize": 24,
-      "fontFamily": 7,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -241,8 +241,8 @@
       "groupIds": [],
       "index": "a9",
       "version": null,
-      "versionNonce": 1873036110,
-      "updated": 1797606114140
+      "versionNonce": 294281458,
+      "updated": 1797610662256
     },
     {
       "type": "line",
@@ -260,7 +260,7 @@
           0
         ]
       ],
-      "strokeColor": "#2563EB",
+      "strokeColor": "#2166A5",
       "backgroundColor": "transparent",
       "strokeWidth": 3.5,
       "strokeStyle": "solid",
@@ -272,8 +272,8 @@
       "groupIds": [],
       "index": "aA",
       "version": null,
-      "versionNonce": 2117001362,
-      "updated": 1797606114140
+      "versionNonce": 1803411246,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -284,7 +284,7 @@
       "text": "Maps entry points,\ncommands, CI checks,\nowners, docs, and\nexisting agent files.",
       "fontSize": 16.5,
       "fontFamily": 6,
-      "strokeColor": "#475569",
+      "strokeColor": "#43566B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -297,8 +297,8 @@
       "groupIds": [],
       "index": "aB",
       "version": null,
-      "versionNonce": 1763355022,
-      "updated": 1797606114140
+      "versionNonce": 2067100338,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -307,8 +307,8 @@
       "y": 506,
       "width": 213,
       "height": 70,
-      "strokeColor": "#E2E8F0",
-      "backgroundColor": "#F8FAFC",
+      "strokeColor": "#E2E8EF",
+      "backgroundColor": "#F7FAFC",
       "fillStyle": "solid",
       "strokeWidth": 1.5,
       "strokeStyle": "solid",
@@ -322,8 +322,8 @@
       "groupIds": [],
       "index": "aC",
       "version": null,
-      "versionNonce": 1248394834,
-      "updated": 1797606114140
+      "versionNonce": 320194926,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -333,8 +333,8 @@
       "height": 15.625,
       "text": "ARTIFACT",
       "fontSize": 12.5,
-      "fontFamily": 7,
-      "strokeColor": "#64748B",
+      "fontFamily": 6,
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -347,8 +347,8 @@
       "groupIds": [],
       "index": "aD",
       "version": null,
-      "versionNonce": 728385486,
-      "updated": 1797606114140
+      "versionNonce": 689458290,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -358,8 +358,8 @@
       "height": 18.125,
       "text": "scan-repo.mjs",
       "fontSize": 14.5,
-      "fontFamily": 3,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -372,8 +372,8 @@
       "groupIds": [],
       "index": "aE",
       "version": null,
-      "versionNonce": 1293509650,
-      "updated": 1797606114140
+      "versionNonce": 1287023534,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -382,7 +382,7 @@
       "y": 192,
       "width": 249,
       "height": 402,
-      "strokeColor": "#EDE9FE",
+      "strokeColor": "#DFE7EF",
       "backgroundColor": "#FFFFFF",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -397,8 +397,8 @@
       "groupIds": [],
       "index": "aF",
       "version": null,
-      "versionNonce": 1937001007,
-      "updated": 1797606114286,
+      "versionNonce": 243706998,
+      "updated": 1797610662350,
       "boundElements": [
         {
           "id": "how-it-works-arrow-41",
@@ -416,8 +416,8 @@
       "y": 212,
       "width": 48,
       "height": 48,
-      "strokeColor": "#7C3AED",
-      "backgroundColor": "#EDE9FE",
+      "strokeColor": "#587896",
+      "backgroundColor": "#DFE7EF",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -429,8 +429,8 @@
       "groupIds": [],
       "index": "aG",
       "version": null,
-      "versionNonce": 1882657234,
-      "updated": 1797606114140
+      "versionNonce": 1183368686,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -440,8 +440,8 @@
       "height": 28.75,
       "text": "2",
       "fontSize": 23,
-      "fontFamily": 7,
-      "strokeColor": "#6D28D9",
+      "fontFamily": 6,
+      "strokeColor": "#3A5773",
       "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "top",
@@ -454,8 +454,8 @@
       "groupIds": [],
       "index": "aH",
       "version": null,
-      "versionNonce": 534326350,
-      "updated": 1797606114140
+      "versionNonce": 1472288754,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -465,8 +465,8 @@
       "height": 17.5,
       "text": "STEP 2",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#6D28D9",
+      "fontFamily": 6,
+      "strokeColor": "#3A5773",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -479,8 +479,8 @@
       "groupIds": [],
       "index": "aI",
       "version": null,
-      "versionNonce": 1188628370,
-      "updated": 1797606114140
+      "versionNonce": 26597422,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -490,8 +490,8 @@
       "height": 27.599999999999998,
       "text": "Design first",
       "fontSize": 24,
-      "fontFamily": 7,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -504,8 +504,8 @@
       "groupIds": [],
       "index": "aJ",
       "version": null,
-      "versionNonce": 1959424654,
-      "updated": 1797606114140
+      "versionNonce": 1836419506,
+      "updated": 1797610662256
     },
     {
       "type": "line",
@@ -523,7 +523,7 @@
           0
         ]
       ],
-      "strokeColor": "#7C3AED",
+      "strokeColor": "#587896",
       "backgroundColor": "transparent",
       "strokeWidth": 3.5,
       "strokeStyle": "solid",
@@ -535,8 +535,8 @@
       "groupIds": [],
       "index": "aK",
       "version": null,
-      "versionNonce": 1765164370,
-      "updated": 1797606114140
+      "versionNonce": 1975951982,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -547,7 +547,7 @@
       "text": "Chooses root vs scoped\nguides, reads the\nplaybook, and builds an\nevidence ledger before\ndrafting.",
       "fontSize": 16.5,
       "fontFamily": 6,
-      "strokeColor": "#475569",
+      "strokeColor": "#43566B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -560,8 +560,8 @@
       "groupIds": [],
       "index": "aL",
       "version": null,
-      "versionNonce": 540602574,
-      "updated": 1797606114140
+      "versionNonce": 691897202,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -570,8 +570,8 @@
       "y": 506,
       "width": 213,
       "height": 70,
-      "strokeColor": "#E2E8F0",
-      "backgroundColor": "#F8FAFC",
+      "strokeColor": "#E2E8EF",
+      "backgroundColor": "#F7FAFC",
       "fillStyle": "solid",
       "strokeWidth": 1.5,
       "strokeStyle": "solid",
@@ -585,8 +585,8 @@
       "groupIds": [],
       "index": "aM",
       "version": null,
-      "versionNonce": 1353042706,
-      "updated": 1797606114140
+      "versionNonce": 904144046,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -596,8 +596,8 @@
       "height": 15.625,
       "text": "ARTIFACT",
       "fontSize": 12.5,
-      "fontFamily": 7,
-      "strokeColor": "#64748B",
+      "fontFamily": 6,
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -610,8 +610,8 @@
       "groupIds": [],
       "index": "aN",
       "version": null,
-      "versionNonce": 1304274702,
-      "updated": 1797606114140
+      "versionNonce": 627066162,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -622,7 +622,7 @@
       "text": "evidence ledger",
       "fontSize": 17,
       "fontFamily": 6,
-      "strokeColor": "#0F172A",
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -635,8 +635,8 @@
       "groupIds": [],
       "index": "aO",
       "version": null,
-      "versionNonce": 866031826,
-      "updated": 1797606114140
+      "versionNonce": 328687342,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -645,7 +645,7 @@
       "y": 192,
       "width": 249,
       "height": 402,
-      "strokeColor": "#FEF3C7",
+      "strokeColor": "#DCE9F4",
       "backgroundColor": "#FFFFFF",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -660,8 +660,8 @@
       "groupIds": [],
       "index": "aP",
       "version": null,
-      "versionNonce": 1868744199,
-      "updated": 1797606114286,
+      "versionNonce": 1782184248,
+      "updated": 1797610662350,
       "boundElements": [
         {
           "id": "how-it-works-arrow-42",
@@ -679,8 +679,8 @@
       "y": 212,
       "width": 48,
       "height": 48,
-      "strokeColor": "#D97706",
-      "backgroundColor": "#FEF3C7",
+      "strokeColor": "#3B77AE",
+      "backgroundColor": "#DCE9F4",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -692,8 +692,8 @@
       "groupIds": [],
       "index": "aQ",
       "version": null,
-      "versionNonce": 1639427730,
-      "updated": 1797606114140
+      "versionNonce": 1130975534,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -703,8 +703,8 @@
       "height": 28.75,
       "text": "3",
       "fontSize": 23,
-      "fontFamily": 7,
-      "strokeColor": "#B45309",
+      "fontFamily": 6,
+      "strokeColor": "#234F78",
       "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "top",
@@ -717,8 +717,8 @@
       "groupIds": [],
       "index": "aR",
       "version": null,
-      "versionNonce": 2043526030,
-      "updated": 1797606114140
+      "versionNonce": 2138185906,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -728,8 +728,8 @@
       "height": 17.5,
       "text": "STEP 3",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#B45309",
+      "fontFamily": 6,
+      "strokeColor": "#234F78",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -742,8 +742,8 @@
       "groupIds": [],
       "index": "aS",
       "version": null,
-      "versionNonce": 531106898,
-      "updated": 1797606114140
+      "versionNonce": 12778350,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -753,8 +753,8 @@
       "height": 27.599999999999998,
       "text": "Write & preserve",
       "fontSize": 24,
-      "fontFamily": 7,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -767,8 +767,8 @@
       "groupIds": [],
       "index": "aT",
       "version": null,
-      "versionNonce": 401283534,
-      "updated": 1797606114140
+      "versionNonce": 495925874,
+      "updated": 1797610662256
     },
     {
       "type": "line",
@@ -786,7 +786,7 @@
           0
         ]
       ],
-      "strokeColor": "#D97706",
+      "strokeColor": "#3B77AE",
       "backgroundColor": "transparent",
       "strokeWidth": 3.5,
       "strokeStyle": "solid",
@@ -798,8 +798,8 @@
       "groupIds": [],
       "index": "aU",
       "version": null,
-      "versionNonce": 54964754,
-      "updated": 1797606114140
+      "versionNonce": 837639598,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -810,7 +810,7 @@
       "text": "Uses a strong skeleton,\nkeeps accurate existing\nrules, and gives every\nfact one home.",
       "fontSize": 16.5,
       "fontFamily": 6,
-      "strokeColor": "#475569",
+      "strokeColor": "#43566B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -823,8 +823,8 @@
       "groupIds": [],
       "index": "aV",
       "version": null,
-      "versionNonce": 1061335054,
-      "updated": 1797606114140
+      "versionNonce": 878910514,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -833,8 +833,8 @@
       "y": 506,
       "width": 213,
       "height": 70,
-      "strokeColor": "#E2E8F0",
-      "backgroundColor": "#F8FAFC",
+      "strokeColor": "#E2E8EF",
+      "backgroundColor": "#F7FAFC",
       "fillStyle": "solid",
       "strokeWidth": 1.5,
       "strokeStyle": "solid",
@@ -848,8 +848,8 @@
       "groupIds": [],
       "index": "aW",
       "version": null,
-      "versionNonce": 1334484946,
-      "updated": 1797606114140
+      "versionNonce": 202471406,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -859,8 +859,8 @@
       "height": 15.625,
       "text": "ARTIFACT",
       "fontSize": 12.5,
-      "fontFamily": 7,
-      "strokeColor": "#64748B",
+      "fontFamily": 6,
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -873,8 +873,8 @@
       "groupIds": [],
       "index": "aX",
       "version": null,
-      "versionNonce": 1003322958,
-      "updated": 1797606114140
+      "versionNonce": 299156978,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -884,8 +884,8 @@
       "height": 18.125,
       "text": "AGENTS.md",
       "fontSize": 14.5,
-      "fontFamily": 3,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -898,8 +898,8 @@
       "groupIds": [],
       "index": "aY",
       "version": null,
-      "versionNonce": 1351275922,
-      "updated": 1797606114140
+      "versionNonce": 926435886,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -908,7 +908,7 @@
       "y": 192,
       "width": 249,
       "height": 402,
-      "strokeColor": "#D1FAE5",
+      "strokeColor": "#D8E8F5",
       "backgroundColor": "#FFFFFF",
       "fillStyle": "solid",
       "strokeWidth": 2,
@@ -923,8 +923,8 @@
       "groupIds": [],
       "index": "aZ",
       "version": null,
-      "versionNonce": 604726324,
-      "updated": 1797606114286,
+      "versionNonce": 409172134,
+      "updated": 1797610662350,
       "boundElements": [
         {
           "id": "how-it-works-arrow-43",
@@ -938,8 +938,8 @@
       "y": 212,
       "width": 48,
       "height": 48,
-      "strokeColor": "#059669",
-      "backgroundColor": "#D1FAE5",
+      "strokeColor": "#1F5F99",
+      "backgroundColor": "#D8E8F5",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -951,8 +951,8 @@
       "groupIds": [],
       "index": "aa",
       "version": null,
-      "versionNonce": 931025746,
-      "updated": 1797606114140
+      "versionNonce": 1917506670,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -962,8 +962,8 @@
       "height": 28.75,
       "text": "4",
       "fontSize": 23,
-      "fontFamily": 7,
-      "strokeColor": "#166534",
+      "fontFamily": 6,
+      "strokeColor": "#0F3F6B",
       "backgroundColor": "transparent",
       "textAlign": "center",
       "verticalAlign": "top",
@@ -976,8 +976,8 @@
       "groupIds": [],
       "index": "ab",
       "version": null,
-      "versionNonce": 1153483470,
-      "updated": 1797606114140
+      "versionNonce": 1271755122,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -987,8 +987,8 @@
       "height": 17.5,
       "text": "STEP 4",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#166534",
+      "fontFamily": 6,
+      "strokeColor": "#0F3F6B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1001,8 +1001,8 @@
       "groupIds": [],
       "index": "ac",
       "version": null,
-      "versionNonce": 1992038674,
-      "updated": 1797606114140
+      "versionNonce": 923932334,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1012,8 +1012,8 @@
       "height": 27.599999999999998,
       "text": "Validate & score",
       "fontSize": 24,
-      "fontFamily": 7,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1026,8 +1026,8 @@
       "groupIds": [],
       "index": "ad",
       "version": null,
-      "versionNonce": 1971009806,
-      "updated": 1797606114140
+      "versionNonce": 197292850,
+      "updated": 1797610662256
     },
     {
       "type": "line",
@@ -1045,7 +1045,7 @@
           0
         ]
       ],
-      "strokeColor": "#059669",
+      "strokeColor": "#1F5F99",
       "backgroundColor": "transparent",
       "strokeWidth": 3.5,
       "strokeStyle": "solid",
@@ -1057,8 +1057,8 @@
       "groupIds": [],
       "index": "ae",
       "version": null,
-      "versionNonce": 498804434,
-      "updated": 1797606114140
+      "versionNonce": 1580667118,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1069,7 +1069,7 @@
       "text": "Checks budgets, links,\nanchors, commands, and\nplaceholders, then\nscores 12 dimensions.",
       "fontSize": 16.5,
       "fontFamily": 6,
-      "strokeColor": "#475569",
+      "strokeColor": "#43566B",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1082,8 +1082,8 @@
       "groupIds": [],
       "index": "af",
       "version": null,
-      "versionNonce": 202172238,
-      "updated": 1797606114140
+      "versionNonce": 288439538,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -1092,8 +1092,8 @@
       "y": 506,
       "width": 213,
       "height": 70,
-      "strokeColor": "#E2E8F0",
-      "backgroundColor": "#F8FAFC",
+      "strokeColor": "#E2E8EF",
+      "backgroundColor": "#F7FAFC",
       "fillStyle": "solid",
       "strokeWidth": 1.5,
       "strokeStyle": "solid",
@@ -1107,8 +1107,8 @@
       "groupIds": [],
       "index": "ag",
       "version": null,
-      "versionNonce": 890403986,
-      "updated": 1797606114140
+      "versionNonce": 1128448814,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1118,8 +1118,8 @@
       "height": 15.625,
       "text": "ARTIFACT",
       "fontSize": 12.5,
-      "fontFamily": 7,
-      "strokeColor": "#64748B",
+      "fontFamily": 6,
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1132,8 +1132,8 @@
       "groupIds": [],
       "index": "ah",
       "version": null,
-      "versionNonce": 953077134,
-      "updated": 1797606114140
+      "versionNonce": 429969074,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1143,8 +1143,8 @@
       "height": 18.125,
       "text": "validate-agents.mjs",
       "fontSize": 14.5,
-      "fontFamily": 3,
-      "strokeColor": "#0F172A",
+      "fontFamily": 6,
+      "strokeColor": "#0B2239",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1157,8 +1157,8 @@
       "groupIds": [],
       "index": "ai",
       "version": null,
-      "versionNonce": 444144210,
-      "updated": 1797606114140
+      "versionNonce": 1755196782,
+      "updated": 1797610662256
     },
     {
       "type": "rectangle",
@@ -1167,8 +1167,8 @@
       "y": 620,
       "width": 1104,
       "height": 112,
-      "strokeColor": "#0B1220",
-      "backgroundColor": "#0B1220",
+      "strokeColor": "#051C2C",
+      "backgroundColor": "#051C2C",
       "fillStyle": "solid",
       "strokeWidth": 2,
       "strokeStyle": "solid",
@@ -1182,8 +1182,8 @@
       "groupIds": [],
       "index": "aj",
       "version": null,
-      "versionNonce": 955902926,
-      "updated": 1797606114140
+      "versionNonce": 431499378,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1193,8 +1193,8 @@
       "height": 17.5,
       "text": "YOU GET",
       "fontSize": 14,
-      "fontFamily": 7,
-      "strokeColor": "#5EEAD4",
+      "fontFamily": 6,
+      "strokeColor": "#9DC8EB",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1207,8 +1207,8 @@
       "groupIds": [],
       "index": "ak",
       "version": null,
-      "versionNonce": 1556480018,
-      "updated": 1797606114140
+      "versionNonce": 462573486,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1219,7 +1219,7 @@
       "text": "A budgeted AGENTS.md   ·   scoped guides when they earn it   ·   a validation trail   ·   a scorecard",
       "fontSize": 19,
       "fontFamily": 6,
-      "strokeColor": "#F8FAFC",
+      "strokeColor": "#F7FAFC",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1232,8 +1232,8 @@
       "groupIds": [],
       "index": "al",
       "version": null,
-      "versionNonce": 984039950,
-      "updated": 1797606114140
+      "versionNonce": 1497254450,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1244,7 +1244,7 @@
       "text": "Evidence over invention. Zero validator errors. Any remaining warning is explained.",
       "fontSize": 15,
       "fontFamily": 6,
-      "strokeColor": "#94A3B8",
+      "strokeColor": "#95A5B6",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1257,8 +1257,8 @@
       "groupIds": [],
       "index": "am",
       "version": null,
-      "versionNonce": 401616338,
-      "updated": 1797606114140
+      "versionNonce": 407382510,
+      "updated": 1797610662256
     },
     {
       "type": "text",
@@ -1268,8 +1268,8 @@
       "height": 16.875,
       "text": "github.com/kamransethi/agents-md-architect",
       "fontSize": 13.5,
-      "fontFamily": 3,
-      "strokeColor": "#64748B",
+      "fontFamily": 6,
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "textAlign": "left",
       "verticalAlign": "top",
@@ -1282,8 +1282,8 @@
       "groupIds": [],
       "index": "an",
       "version": null,
-      "versionNonce": 1087361102,
-      "updated": 1797606114140
+      "versionNonce": 253375474,
+      "updated": 1797610662256
     },
     {
       "id": "how-it-works-arrow-41",
@@ -1293,7 +1293,7 @@
       "width": 24,
       "height": 0,
       "angle": 0,
-      "strokeColor": "#64748B",
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "fillStyle": "solid",
       "strokeWidth": 2.5,
@@ -1304,13 +1304,13 @@
       "frameId": "frame-how-it-works",
       "index": "ao",
       "roundness": null,
-      "seed": 148645970,
+      "seed": 1017601902,
       "version": 4,
-      "versionNonce": 808075986,
+      "versionNonce": 1686140142,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1797606114287,
-      "created": 1797606114285,
+      "updated": 1797610662351,
+      "created": 1797610662349,
       "link": null,
       "locked": false,
       "points": [
@@ -1351,7 +1351,7 @@
       "width": 24,
       "height": 0,
       "angle": 0,
-      "strokeColor": "#64748B",
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "fillStyle": "solid",
       "strokeWidth": 2.5,
@@ -1362,13 +1362,13 @@
       "frameId": "frame-how-it-works",
       "index": "ap",
       "roundness": null,
-      "seed": 546749902,
+      "seed": 1267930738,
       "version": 4,
-      "versionNonce": 1665013906,
+      "versionNonce": 46114606,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1797606114288,
-      "created": 1797606114285,
+      "updated": 1797610662352,
+      "created": 1797610662349,
       "link": null,
       "locked": false,
       "points": [
@@ -1409,7 +1409,7 @@
       "width": 24,
       "height": 0,
       "angle": 0,
-      "strokeColor": "#64748B",
+      "strokeColor": "#687B8F",
       "backgroundColor": "transparent",
       "fillStyle": "solid",
       "strokeWidth": 2.5,
@@ -1420,13 +1420,13 @@
       "frameId": "frame-how-it-works",
       "index": "aq",
       "roundness": null,
-      "seed": 1737969170,
+      "seed": 1000685998,
       "version": 4,
-      "versionNonce": 953235026,
+      "versionNonce": 1860079982,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1797606114290,
-      "created": 1797606114285,
+      "updated": 1797610662354,
+      "created": 1797610662349,
       "link": null,
       "locked": false,
       "points": [
@@ -1461,7 +1461,7 @@
     }
   ],
   "appState": {
-    "viewBackgroundColor": "#F7F4EE",
+    "viewBackgroundColor": "#F2F5F8",
     "gridSize": null
   },
   "files": {}

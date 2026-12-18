@@ -8,6 +8,10 @@ All notable changes to AGENTS.md Architect are recorded here. The format follows
 
 - AGENTS.md guide (`docs/agents-md-guide.md`) and operating-manual exhibit (`assets/operating-manual.svg`, `assets/social/operating-manual.png`) covering why AGENTS.md matters, the eight sections of an excellent guide, and the four-part standard behind it, plus a LinkedIn post in `docs/launch-kit.md`.
 
+### Changed
+
+- Restyled all five Excalidraw artboards with Nunito typography and a McKinsey-inspired blue and gray palette; regenerated the SVGs, LinkedIn PNGs, and GitHub social preview.
+
 ## [1.0.0] - 2026-12-18
 
 First public release.
