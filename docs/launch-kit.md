@@ -40,7 +40,7 @@ If a fresh clone needs a verification pass, run `npm run check`.
 
 ## 3. LinkedIn posts
 
-Pick one post. The recommended post below explains why an excellent AGENTS.md matters, walks through its eight-section structure, and uses a single exhibit; the product-led drafts after it lead with the problem and use the four-image carousel. Every draft fits within LinkedIn's 3,000-character limit.
+Pick one post. The recommended post below is **145 words** (under the 150-word limit), explains why an excellent AGENTS.md matters, walks through its eight-section structure, and uses a single exhibit. The longer product-led drafts after it lead with the problem and use the four-image carousel.
 
 ### Why an excellent AGENTS.md matters — recommended
 
@@ -48,46 +48,22 @@ Attach one image: `assets/social/operating-manual.png` (2400 × 3000, 4:5). The 
 
 Copy and paste:
 
-> Every coding agent starts every task cold.
+> Every coding agent starts cold. It knows how to code, not your repo: which layer owns the data, which command runs the tests, what never to touch, or how to prove a change is done.
 >
-> It knows how to write code. It does not know how your repo works: which layer owns the data, which command actually runs the tests, what must never be touched, or how to prove a change is done.
+> AGENTS.md matters: it is the short, version-controlled operating manual your agent reads before it acts ? not a README summary.
 >
-> That is why AGENTS.md matters. It is the one short, version-controlled file a coding agent reads before it acts — the difference between a prepared teammate and a confident guesser.
+> An excellent one has eight parts: identity, scope & architecture; read first; a STOP checklist; task routing; commands & verification; invariants & enforcers; settled decisions; and a done gate with a stop rule.
 >
-> Adoption is already mainstream. A census of 22,854 popular, active GitHub repos found a root AGENTS.md or CLAUDE.md in 26.3% overall, and 59.6% of the 89 most-starred repos. New adopters now start with AGENTS.md.
+> Short, concrete, verified, enforced. Standing orders, not a wiki.
 >
-> An excellent AGENTS.md is not a README summary. It is an operating manual with a deliberate structure:
+> I built AGENTS.md Architect to do this in one run: scan the repo, write a budgeted guide from evidence, validate every link, path, and command, and score 12 dimensions.
 >
-> 1. Identity, scope & architecture — what the repo is, where the boundaries are, and what is off-limits.
-> 2. Read first — the one architecture or design doc to open before editing.
-> 3. STOP checklist — three to seven blockers to clear before code or an answer.
-> 4. Task routing — each change type → its exact owner doc, skill, or file set.
-> 5. Commands & verification — exact setup, test, lint, build, and done-gate commands.
-> 6. Invariants & enforcers — each rule names its lint, test, CI job, or reviewer; review-only rules stay separate.
-> 7. Settled decisions — what an agent should not re-propose, linked to the rationale owner.
-> 8. Done gate & stop rule — a command proves the change. If it can't run: stop, name the rule, say what you tried, and ask.
->
-> What makes it excellent is restraint: short enough to load on every task, with detail behind links and one owner per fact. Every command, path, and pointer is verified against the repo. Every rule names its enforcer. Standing orders, not a wiki.
->
-> The payoff: a fresh session knows where to start, what to read, what to run, what not to break, and how to prove it is done. Agents act on what the file makes explicit: research shows they follow concrete commands and tools in context files.
->
-> That is why I built AGENTS.md Architect, an open-source agent skill that turns this structure into a repeatable workflow. It:
->
-> • Deep-scans the repository for real entry points, scripts, boundaries, and checks.
-> • Writes a budgeted AGENTS.md from evidence — no invented commands or generic filler.
-> • Validates every link, path, package script, and size budget.
-> • Scores the result on 12 dimensions and names any gaps.
->
-> It preserves accurate existing rules, never overwrites silently, and works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, GitHub Copilot, and other Agent Skills hosts.
->
-> MIT licensed. Zero dependencies. One command:
+> Open source. MIT. Zero deps.
 > npx skills add kamransethi/agents-md-architect
 >
 > GitHub: https://github.com/kamransethi/agents-md-architect
 >
-> What is the one non-obvious rule your coding agent always needs in your repo?
->
-> Full sources and the guide: in the first comment.
+> What non-obvious rule does your agent always need?
 
 **First comment — post it immediately and pin it:**
 
@@ -200,7 +176,7 @@ For a native LinkedIn carousel, export the square images in order as a PDF (1200
 - [ ] The install command works from a clean terminal: `npx skills add kamransethi/agents-md-architect`.
 - [ ] README renders correctly on GitHub: hero, all five SVGs, install block, and links.
 - [ ] Repository is pinned on your GitHub profile.
-- [ ] For the why + structure post: the adoption numbers, eight-section structure, and source links still match [the AGENTS.md guide](agents-md-guide.md) and the current paper versions.
+- [ ] For the why + structure post: the structure, claims, and source links still match [the AGENTS.md guide](agents-md-guide.md) and the current paper versions.
 
 **On launch day**
 
